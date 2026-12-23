@@ -57,7 +57,7 @@ counsellor can see *why* the agent labelled something urgent.
 Two engines, one interface:
 
 - **Gemini engine** — sends the enquiry to Google Gemini
-  (`gemini-2.0-flash`) with a prompt that demands strict JSON matching the
+  (`gemini-2.5-flash-lite`) with a prompt that demands strict JSON matching the
   triage-card schema. Temperature 0.2 for consistent classification.
 - **Rule engine** — deterministic keyword scoring + regex extraction. It is
   the offline fallback and the safety net: if the API call fails for any
@@ -68,15 +68,16 @@ Two engines, one interface:
 
 - **Python 3** (standard library only — zero third-party dependencies)
 - **Google Gemini API** (`generativelanguage.googleapis.com`, model
-  `gemini-2.0-flash`) for classification, extraction and reply drafting
-- `unittest` for tests (6 tests covering the rule engine)
+  `gemini-2.5-flash-lite`) for classification, extraction and reply drafting
+- `unittest` for tests (16 tests: rule engine, input hardening,
+  Gemini output validation)
 
 ## Setup instructions
 
 Requires Python 3.10+. No packages to install.
 
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/Shaikh-911/enquiry-triage-agent.git
 cd enquiry-triage-agent
 
 # 1) Run the demo on the sample enquiries (offline rule engine)
@@ -100,10 +101,11 @@ python3 -m unittest discover tests -v
 
 - Screenshot above; full text output in
   [`docs/demo-output.txt`](docs/demo-output.txt).
-- Sample input: [`samples/enquiries.json`](samples/enquiries.json) — five
-  realistic enquiries (admission, visa refusal, fees, deadline, documents).
-  The agent correctly flags the visa refusal as **HIGH** urgency and routes
-  each enquiry to a different team.
+- Sample input: [`samples/enquiries.json`](samples/enquiries.json) — seven
+  realistic enquiries (admission, visa refusal, fees, deadline, documents,
+  a mixed visa-rejection + refund case, and a Hinglish enquiry). Output is
+  sorted urgent-first: both visa cases flag **HIGH** and route to the Visa
+  team, ahead of routine questions.
 
 ## Challenges faced
 
@@ -118,10 +120,22 @@ python3 -m unittest discover tests -v
 - **No-key demo problem:** reviewers may not have an API key. The rule
   engine makes the prototype runnable and testable offline with zero setup,
   while the Gemini path shows the real LLM workflow.
-- **Category overlap:** real enquiries mix topics ("visa refused, fees
-  already paid"). Keyword scoring picks the dominant intent, and urgency
-  signals are checked independently of category so urgent cases are never
-  buried.
+- **Category overlap:** real enquiries mix topics ("visa rejected, fees
+  refund?"). Word-boundary keyword scoring (capped per keyword, so stuffing
+  or substrings like "fee" in "feedback" can't dominate) picks the dominant
+  intent; a refusal/rejection strongly weights visa; ties break by which
+  intent the sender mentioned first. Urgency is scored independently of
+  category, with regex patterns so natural phrasing ("deadline *is*
+  tomorrow") matches.
+- **Prompt injection:** enquiry text is untrusted. Instructions live in
+  Gemini's `systemInstruction`, the enquiry is wrapped in delimiters that
+  are stripped from the input, and every field of the model's JSON is
+  schema-validated before use — anything off-spec falls back to the rule
+  engine. Human review of drafts bounds the impact further.
+- **Hostile input:** a 200 KB unbroken string originally stalled the email
+  regex for over two minutes (quadratic backtracking, found by testing).
+  Input is now size-capped, regex quantifiers are bounded, and a regression
+  test guards it.
 
 ## Future improvements
 
@@ -137,8 +151,8 @@ python3 -m unittest discover tests -v
 
 ```
 agent.py                  # the agent (Gemini engine + rule engine + CLI)
-samples/enquiries.json    # five sample student enquiries
-tests/test_agent.py       # unit tests for the rule engine
+samples/enquiries.json    # seven sample student enquiries
+tests/test_agent.py       # unit tests (rules, hardening, validation)
 docs/demo-output.txt      # full sample run output
 docs/demo-screenshot.png  # demo screenshot
 README.md                 # this file

@@ -1,1 +1,37 @@
-[{"body":"Hello, I am Priya Sharma. I want to apply for MS in Computer Science in the UK for the September 2027 intake. I have completed my B.Sc with 78%. Which universities can I apply to and what are the entry requirements? My phone is +91 98765 43210.","from":"priya.sharma@example.com","subject":"MS in Computer Science in UK - September 2027 intake"},{"body":"Sir, my Canada student visa was refused yesterday. The refusal letter says insufficient funds. My course starts in January 2027 and I have already paid the tuition deposit. Please help urgently, should I reapply or appeal?","from":"rahul.verma@example.com","subject":"URGENT: Visa refused, need help ASAP"},{"body":"Hi, what are the tuition fees for an MBA in Australia? Are there any scholarships or discounts for Indian students? Can I pay the fees in installments or take an education loan?","from":"sneha.patel@example.com","subject":"Fees and scholarship for MBA in Australia"},{"body":"Hello team, what is the last date to apply for masters in engineering in Germany for the October 2027 intake? When should I apply so I don't miss the application window?","from":"amit.kumar@example.com","subject":"Application deadline for Germany winter intake"},{"body":"Hi, I am planning to study in Ireland. Which documents do I need? I have my passport and marksheet ready, but my IELTS score is 6.0. Do I also need an SOP and LOR from my college?","from":"kavya.nair@example.com","subject":"Documents required - IELTS and transcripts"}]
+[
+  {
+    "body": "Hello, I am Priya Sharma. I want to apply for MS in Computer Science in the UK for the September 2027 intake. I have completed my B.Sc with 78%. Which universities can I apply to and what are the entry requirements? My phone is +91 98765 43210.",
+    "from": "priya.sharma@example.com",
+    "subject": "MS in Computer Science in UK - September 2027 intake"
+  },
+  {
+    "body": "Sir, my Canada student visa was refused yesterday. The refusal letter says insufficient funds. My course starts in January 2027 and I have already paid the tuition deposit. Please help urgently, should I reapply or appeal?",
+    "from": "rahul.verma@example.com",
+    "subject": "URGENT: Visa refused, need help ASAP"
+  },
+  {
+    "body": "Hi, what are the tuition fees for an MBA in Australia? Are there any scholarships or discounts for Indian students? Can I pay the fees in installments or take an education loan?",
+    "from": "sneha.patel@example.com",
+    "subject": "Fees and scholarship for MBA in Australia"
+  },
+  {
+    "body": "Hello team, what is the last date to apply for masters in engineering in Germany for the October 2027 intake? When should I apply so I don't miss the application window?",
+    "from": "amit.kumar@example.com",
+    "subject": "Application deadline for Germany winter intake"
+  },
+  {
+    "body": "Hi, I am planning to study in Ireland. Which documents do I need? I have my passport and marksheet ready, but my IELTS score is 6.0. Do I also need an SOP and LOR from my college?",
+    "from": "kavya.nair@example.com",
+    "subject": "Documents required - IELTS and transcripts"
+  },
+  {
+    "subject": "Visa rejected + fees refund?",
+    "from": "rohan.mehta@example.com",
+    "body": "Hello, my UK visa was rejected last week and I had already paid the tuition fees deposit. The university deadline is tomorrow for deferring my intake. What should I do first, reapply for visa or ask for a fees refund?"
+  },
+  {
+    "subject": "UK me padhai ke liye fees kitni hai",
+    "from": "imran.shaikh@example.com",
+    "body": "Bhaiya mujhe UK me padhai karni hai, fees kitni hai aur visa process batao. September 2027 intake ke liye apply karna hai."
+  }
+]

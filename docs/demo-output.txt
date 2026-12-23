@@ -1,0 +1,113 @@
+
+====================================================================
+ENQUIRY 1: MS in Computer Science in UK - September 2027 intake
+From: priya.sharma@example.com
+--------------------------------------------------------------------
+Category : admission
+Urgency  : LOW
+Route to : Admissions counselling
+Engine   : rules
+Summary  : Admission enquiry: Hello, I am Priya Sharma.
+Extracted: {"country": "UK", "course_interest": "ms", "intake": "September 2027", "phone": "+91 98765 43210"}
+Why      : category 'admission' scored 3 keyword hits
+
+Draft reply (counsellor to review before sending):
+Dear Student,
+
+Thank you for your interest in studying an MS in UK for September 2027. A counsellor will review your profile and share suitable universities and entry requirements.
+
+Could you please share your latest academic scores and preferred intake so we can assist you better?
+
+Warm regards,
+GEMINI Education Team
+
+====================================================================
+ENQUIRY 2: URGENT: Visa refused, need help ASAP
+From: rahul.verma@example.com
+--------------------------------------------------------------------
+Category : visa
+Urgency  : HIGH
+Route to : Visa team
+Engine   : rules
+Summary  : Visa enquiry: Sir, my Canada student visa was refused yesterday.
+Extracted: {"country": "Canada", "intake": "January 2027"}
+Why      : category 'visa' scored 3 keyword hits; visa refusal mentioned; sender marked it urgent
+
+Draft reply (counsellor to review before sending):
+Dear Student,
+
+Thank you for reaching out about your visa query. Our visa team will review your case and guide you on the next steps and documents required.
+
+Could you please share your latest academic scores and preferred intake so we can assist you better?
+
+Warm regards,
+GEMINI Education Team
+
+====================================================================
+ENQUIRY 3: Fees and scholarship for MBA in Australia
+From: sneha.patel@example.com
+--------------------------------------------------------------------
+Category : fees
+Urgency  : LOW
+Route to : Finance desk
+Engine   : rules
+Summary  : Fees enquiry: Hi, what are the tuition fees for an MBA in Australia?
+Extracted: {"country": "Australia", "course_interest": "mba"}
+Why      : category 'fees' scored 9 keyword hits
+
+Draft reply (counsellor to review before sending):
+Dear Student,
+
+Thank you for your question about fees. Our finance desk will share the exact fee structure, scholarship options and payment schedule for your course.
+
+Could you please share your latest academic scores and preferred intake so we can assist you better?
+
+Warm regards,
+GEMINI Education Team
+
+====================================================================
+ENQUIRY 4: Application deadline for Germany winter intake
+From: amit.kumar@example.com
+--------------------------------------------------------------------
+Category : deadline
+Urgency  : MEDIUM
+Route to : Admissions counselling
+Engine   : rules
+Summary  : Deadline enquiry: Hello team, what is the last date to apply for masters in engineering in Germany for the October 2027 intake?
+Extracted: {"country": "Germany", "course_interest": "masters", "intake": "October 2027"}
+Why      : category 'deadline' scored 4 keyword hits; deadline enquiries are time-sensitive by default
+
+Draft reply (counsellor to review before sending):
+Dear Student,
+
+Thank you for asking about deadlines for October 2027. We will confirm the application closing dates and help you plan your timeline.
+
+Could you please share your latest academic scores and preferred intake so we can assist you better?
+
+Warm regards,
+GEMINI Education Team
+
+====================================================================
+ENQUIRY 5: Documents required - IELTS and transcripts
+From: kavya.nair@example.com
+--------------------------------------------------------------------
+Category : documents
+Urgency  : LOW
+Route to : Documentation desk
+Engine   : rules
+Summary  : Documents enquiry: Hi, I am planning to study in Ireland.
+Extracted: {"country": "Ireland"}
+Why      : category 'documents' scored 6 keyword hits
+
+Draft reply (counsellor to review before sending):
+Dear Student,
+
+Thank you for your question about documents. Our documentation desk will share the checklist for your application.
+
+Could you please share your latest academic scores and preferred intake so we can assist you better?
+
+Warm regards,
+GEMINI Education Team
+
+====================================================================
+Triaged 5 enquiries | 1 high-urgency | drafts ready for counsellor review (nothing auto-sent)

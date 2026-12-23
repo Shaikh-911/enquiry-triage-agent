@@ -1,113 +1,146 @@
+Queue: 7 enquiries — 2 high, 1 medium, 4 low urgency (sorted, urgent first)
 
 ====================================================================
-ENQUIRY 1: MS in Computer Science in UK - September 2027 intake
-From: priya.sharma@example.com
---------------------------------------------------------------------
-Category : admission
-Urgency  : LOW
-Route to : Admissions counselling
-Engine   : rules
-Summary  : Admission enquiry: Hello, I am Priya Sharma.
-Extracted: {"country": "UK", "course_interest": "ms", "intake": "September 2027", "phone": "+91 98765 43210"}
-Why      : category 'admission' scored 3 keyword hits
-
-Draft reply (counsellor to review before sending):
-Dear Student,
-
-Thank you for your interest in studying an MS in UK for September 2027. A counsellor will review your profile and share suitable universities and entry requirements.
-
-Could you please share your latest academic scores and preferred intake so we can assist you better?
-
-Warm regards,
-GEMINI Education Team
-
-====================================================================
-ENQUIRY 2: URGENT: Visa refused, need help ASAP
+ENQUIRY 1: URGENT: Visa refused, need help ASAP
 From: rahul.verma@example.com
 --------------------------------------------------------------------
 Category : visa
 Urgency  : HIGH
 Route to : Visa team
 Engine   : rules
-Summary  : Visa enquiry: Sir, my Canada student visa was refused yesterday.
+Summary  : Visa enquiry: URGENT: Visa refused, need help ASAP.
 Extracted: {"country": "Canada", "intake": "January 2027"}
-Why      : category 'visa' scored 3 keyword hits; visa refusal mentioned; sender marked it urgent
+Why      : category 'visa' scored 8 keyword hit(s); visa refusal/rejection mentioned; sender marked it urgent; sender asked for ASAP reply
 
 Draft reply (counsellor to review before sending):
 Dear Student,
 
-Thank you for reaching out about your visa query. Our visa team will review your case and guide you on the next steps and documents required.
-
-Could you please share your latest academic scores and preferred intake so we can assist you better?
+Thank you for reaching out about your visa query. Our visa team will review your case on priority and guide you on the next steps and documents required.
 
 Warm regards,
 GEMINI Education Team
 
 ====================================================================
-ENQUIRY 3: Fees and scholarship for MBA in Australia
-From: sneha.patel@example.com
+ENQUIRY 2: Visa rejected + fees refund?
+From: rohan.mehta@example.com
 --------------------------------------------------------------------
-Category : fees
-Urgency  : LOW
-Route to : Finance desk
+Category : visa
+Urgency  : HIGH
+Route to : Visa team
 Engine   : rules
-Summary  : Fees enquiry: Hi, what are the tuition fees for an MBA in Australia?
-Extracted: {"country": "Australia", "course_interest": "mba"}
-Why      : category 'fees' scored 9 keyword hits
+Summary  : Visa enquiry: Visa rejected + fees refund?.
+Extracted: {"country": "UK"}
+Why      : category 'visa' scored 8 keyword hit(s); visa refusal/rejection mentioned; deadline/interview is today or tomorrow
 
 Draft reply (counsellor to review before sending):
 Dear Student,
 
-Thank you for your question about fees. Our finance desk will share the exact fee structure, scholarship options and payment schedule for your course.
-
-Could you please share your latest academic scores and preferred intake so we can assist you better?
+Thank you for reaching out about your visa query. Our visa team will review your case on priority and guide you on the next steps and documents required.
 
 Warm regards,
 GEMINI Education Team
 
 ====================================================================
-ENQUIRY 4: Application deadline for Germany winter intake
+ENQUIRY 3: Application deadline for Germany winter intake
 From: amit.kumar@example.com
 --------------------------------------------------------------------
 Category : deadline
 Urgency  : MEDIUM
 Route to : Admissions counselling
 Engine   : rules
-Summary  : Deadline enquiry: Hello team, what is the last date to apply for masters in engineering in Germany for the October 2027 intake?
+Summary  : Deadline enquiry: Application deadline for Germany winter intake.
 Extracted: {"country": "Germany", "course_interest": "masters", "intake": "October 2027"}
-Why      : category 'deadline' scored 4 keyword hits; deadline enquiries are time-sensitive by default
+Why      : category 'deadline' scored 4 keyword hit(s); deadline enquiries are time-sensitive by default
 
 Draft reply (counsellor to review before sending):
 Dear Student,
 
 Thank you for asking about deadlines for October 2027. We will confirm the application closing dates and help you plan your timeline.
 
-Could you please share your latest academic scores and preferred intake so we can assist you better?
+Warm regards,
+GEMINI Education Team
+
+====================================================================
+ENQUIRY 4: MS in Computer Science in UK - September 2027 intake
+From: priya.sharma@example.com
+--------------------------------------------------------------------
+Category : admission
+Urgency  : LOW
+Route to : Admissions counselling
+Engine   : rules
+Summary  : Admission enquiry: MS in Computer Science in UK - September 2027 intake.
+Extracted: {"name": "Priya Sharma", "country": "UK", "course_interest": "ms", "intake": "September 2027"}
+Why      : category 'admission' scored 2 keyword hit(s)
+
+Draft reply (counsellor to review before sending):
+Dear Priya,
+
+Thank you for your interest in studying an MS in UK for September 2027. A counsellor will review your profile and share suitable universities and entry requirements.
+
+Could you please share your latest academic scores so we can assist you better?
 
 Warm regards,
 GEMINI Education Team
 
 ====================================================================
-ENQUIRY 5: Documents required - IELTS and transcripts
+ENQUIRY 5: Fees and scholarship for MBA in Australia
+From: sneha.patel@example.com
+--------------------------------------------------------------------
+Category : fees
+Urgency  : LOW
+Route to : Finance desk
+Engine   : rules
+Summary  : Fees enquiry: Fees and scholarship for MBA in Australia.
+Extracted: {"country": "Australia", "course_interest": "mba"}
+Why      : category 'fees' scored 6 keyword hit(s)
+
+Draft reply (counsellor to review before sending):
+Dear Student,
+
+Thank you for your question about fees. Our finance desk will share the exact fee structure, scholarship options and payment schedule for your course.
+
+Warm regards,
+GEMINI Education Team
+
+====================================================================
+ENQUIRY 6: Documents required - IELTS and transcripts
 From: kavya.nair@example.com
 --------------------------------------------------------------------
 Category : documents
 Urgency  : LOW
 Route to : Documentation desk
 Engine   : rules
-Summary  : Documents enquiry: Hi, I am planning to study in Ireland.
+Summary  : Documents enquiry: Documents required - IELTS and transcripts.
 Extracted: {"country": "Ireland"}
-Why      : category 'documents' scored 6 keyword hits
+Why      : category 'documents' scored 8 keyword hit(s)
 
 Draft reply (counsellor to review before sending):
 Dear Student,
 
 Thank you for your question about documents. Our documentation desk will share the checklist for your application.
 
-Could you please share your latest academic scores and preferred intake so we can assist you better?
+Warm regards,
+GEMINI Education Team
+
+====================================================================
+ENQUIRY 7: UK me padhai ke liye fees kitni hai
+From: imran.shaikh@example.com
+--------------------------------------------------------------------
+Category : fees
+Urgency  : LOW
+Route to : Finance desk
+Engine   : rules
+Summary  : Fees enquiry: UK me padhai ke liye fees kitni hai.
+Extracted: {"country": "UK", "intake": "September 2027"}
+Why      : category 'fees' scored 2 keyword hit(s)
+
+Draft reply (counsellor to review before sending):
+Dear Student,
+
+Thank you for your question about fees. Our finance desk will share the exact fee structure, scholarship options and payment schedule for your course.
 
 Warm regards,
 GEMINI Education Team
 
 ====================================================================
-Triaged 5 enquiries | 1 high-urgency | drafts ready for counsellor review (nothing auto-sent)
+Triaged 7 enquiries | 2 high-urgency | drafts ready for counsellor review (nothing auto-sent)

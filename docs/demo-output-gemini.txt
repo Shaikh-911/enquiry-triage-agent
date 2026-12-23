@@ -1,0 +1,176 @@
+Queue: 7 enquiries — 2 high, 5 medium, 0 low urgency (sorted, urgent first)
+
+====================================================================
+ENQUIRY 1: URGENT: Visa refused, need help ASAP
+From: rahul.verma@example.com
+--------------------------------------------------------------------
+Category : visa
+Urgency  : HIGH
+Route to : Visa team
+Engine   : gemini
+Summary  : Student's Canadian student visa was refused due to insufficient funds and they are seeking urgent advice on reapplying or appealing.
+Extracted: {"country": "Canada", "intake": "January 2027"}
+Why      : The student explicitly mentions visa refusal and asks for help.; The student states 'URGENT' and 'need help ASAP', indicating high urgency.
+
+Draft reply (counsellor to review before sending):
+Dear Student,
+
+Thank you for reaching out to us. We understand this is a stressful situation, and we are here to help.
+
+We have received your enquiry regarding your Canadian student visa refusal. To best advise you on the next steps, whether it be reapplying or appealing, we will need to review your refusal letter and understand your financial situation in detail.
+
+Could you please provide us with a copy of the refusal letter and any supporting financial documents you submitted? Once we have these, a counsellor will review them and contact you to discuss your options.
+
+We look forward to assisting you.
+
+Sincerely,
+[Your Name/Consultancy Name]
+
+====================================================================
+ENQUIRY 2: Visa rejected + fees refund?
+From: rohan.mehta@example.com
+--------------------------------------------------------------------
+Category : visa
+Urgency  : HIGH
+Route to : Visa team
+Engine   : gemini
+Summary  : Student's UK visa was rejected, and they are inquiring about reapplying for the visa versus requesting a tuition fees refund before the university's deferral deadline.
+Extracted: {"country": "UK"}
+Why      : The primary issue is a visa rejection, which falls under the 'visa' category.; The student has a deadline tomorrow for deferring their intake, making the situation time-sensitive and thus 'high' urgency.
+
+Draft reply (counsellor to review before sending):
+Dear Student,
+
+Thank you for reaching out to us. We understand this is a stressful situation, and we are here to help.
+
+Given that the university's deferral deadline is tomorrow, it is crucial to address this first. We recommend prioritizing the deferral process to secure your place for a future intake. Following that, we can discuss the best course of action regarding your visa reapplication and the possibility of a tuition fees refund.
+
+Please let us know if you would like to schedule a call to discuss this in detail. We will need more information about your visa rejection and the terms of your tuition fee payment.
+
+Best regards,
+[Your Name/Consultancy Name]
+
+====================================================================
+ENQUIRY 3: MS in Computer Science in UK - September 2027 intake
+From: priya.sharma@example.com
+--------------------------------------------------------------------
+Category : admission
+Urgency  : MEDIUM
+Route to : Admissions counselling
+Engine   : gemini
+Summary  : Priya Sharma is seeking information about MS in Computer Science programs in the UK for the September 2027 intake, including university options and entry requirements.
+Extracted: {"name": "Priya Sharma", "country": "UK", "course_interest": "MS in Computer Science", "intake": "September 2027"}
+Why      : The student is asking about university applications and entry requirements, which falls under the 'admission' category.; The intake is for September 2027, which is more than a year away, making the urgency 'medium'.
+
+Draft reply (counsellor to review before sending):
+Dear Priya,
+
+Thank you for your interest in pursuing an MS in Computer Science in the UK. We can certainly assist you with information on suitable universities and their entry requirements for the September 2027 intake.
+
+To help us guide you better, could you please provide details about your B.Sc degree (major, university, and exact completion date)? Also, do you have any specific universities in mind, or any particular areas within Computer Science you are interested in?
+
+We look forward to hearing from you.
+
+Best regards,
+[Your Name/Consultancy Name]
+
+====================================================================
+ENQUIRY 4: Fees and scholarship for MBA in Australia
+From: sneha.patel@example.com
+--------------------------------------------------------------------
+Category : fees
+Urgency  : MEDIUM
+Route to : Finance desk
+Engine   : gemini
+Summary  : The student is inquiring about MBA tuition fees in Australia, scholarship opportunities for Indian students, and payment options like installments or education loans.
+Extracted: {"country": "Australia", "course_interest": "MBA"}
+Why      : The primary focus of the enquiry is on tuition fees and scholarships, making 'fees' the most appropriate category.; The student is asking multiple detailed questions about financial aspects, indicating a need for comprehensive information, hence 'medium' urgency.
+
+Draft reply (counsellor to review before sending):
+Dear Student,
+
+Thank you for reaching out to us regarding your interest in pursuing an MBA in Australia. We understand you have questions about tuition fees, scholarship opportunities for Indian students, and payment options such as installments or education loans.
+
+We would be happy to assist you with this information. To provide you with the most accurate details, could you please share your preferred intake period (e.g., Fall 2024, Spring 2025)?
+
+In the meantime, we can start gathering information on typical MBA program fees and available scholarships. We will also look into the possibilities of installment plans and education loans.
+
+We look forward to hearing from you soon.
+
+Best regards,
+[Your Name/Consultancy Name]
+
+====================================================================
+ENQUIRY 5: Application deadline for Germany winter intake
+From: amit.kumar@example.com
+--------------------------------------------------------------------
+Category : deadline
+Urgency  : MEDIUM
+Route to : Admissions counselling
+Engine   : gemini
+Summary  : The student is asking for the application deadline for Master's in Engineering programs in Germany for the October 2027 intake.
+Extracted: {"country": "Germany", "course_interest": "Masters in Engineering", "intake": "October 2027"}
+Why      : The core of the enquiry is about application deadlines.; The student is asking for specific dates, indicating a need for timely information, but the intake is far in the future, making it medium urgency.
+
+Draft reply (counsellor to review before sending):
+Dear Student,
+
+Thank you for reaching out to us. We understand you're interested in applying for a Master's in Engineering in Germany for the October 2027 intake and are seeking information about the application deadlines.
+
+Application deadlines can vary significantly depending on the specific university and program. To provide you with the most accurate information, could you please let us know which universities or specific programs you are interested in? 
+
+In the meantime, generally, for the winter intake (starting around October), applications often open in the late summer or early autumn of the preceding year and can close anywhere from February to July of the year of intake. It's always best to check the specific university's admission page.
+
+We look forward to hearing from you so we can assist you further.
+
+Best regards,
+[Your Name/Consultancy Name]
+
+====================================================================
+ENQUIRY 6: Documents required - IELTS and transcripts
+From: kavya.nair@example.com
+--------------------------------------------------------------------
+Category : documents
+Urgency  : MEDIUM
+Route to : Documentation desk
+Engine   : gemini
+Summary  : The student is asking about the required documents for studying in Ireland, specifically mentioning IELTS, transcripts, SOP, and LOR.
+Extracted: {"country": "Ireland"}
+Why      : The student explicitly asks about 'Documents required'.; The student mentions specific documents like IELTS, transcripts, SOP, and LOR.; The query is not time-sensitive as no specific deadline is mentioned.; The student is asking for general information about required documents.
+
+Draft reply (counsellor to review before sending):
+Dear Student,
+
+Thank you for your email. We understand you are planning to study in Ireland and are inquiring about the necessary documents. To help you further, could you please provide more details about the specific programs or universities you are interested in? This will allow us to give you precise information regarding IELTS requirements, transcripts, SOPs, LORs, and any other documentation needed.
+
+We look forward to hearing from you.
+
+Best regards,
+[Your Name/Consultancy Name]
+
+====================================================================
+ENQUIRY 7: UK me padhai ke liye fees kitni hai
+From: imran.shaikh@example.com
+--------------------------------------------------------------------
+Category : fees
+Urgency  : MEDIUM
+Route to : Finance desk
+Engine   : gemini
+Summary  : The student is asking about the fees for studying in the UK and the visa process for the September 2027 intake.
+Extracted: {"country": "UK", "intake": "September 2027"}
+Why      : The primary question is about fees.; The student is asking about the visa process as well, but fees are mentioned first.; The intake is in 2027, which is not immediate, making the urgency medium.
+
+Draft reply (counsellor to review before sending):
+Dear Student,
+
+Thank you for your interest in studying in the UK. We understand you have questions about the fees and the visa process for the September 2027 intake. 
+
+To provide you with the most accurate information, could you please let us know which specific courses or universities you are interested in? This will help us to give you detailed information on the associated fees and guide you through the application and visa procedures.
+
+We look forward to hearing from you.
+
+Best regards,
+[Your Name/Consultancy Name]
+
+====================================================================
+Triaged 7 enquiries | 2 high-urgency | drafts ready for counsellor review (nothing auto-sent)

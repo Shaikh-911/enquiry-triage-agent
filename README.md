@@ -14,7 +14,9 @@ approves every reply.
 
 ![Demo output](docs/demo-screenshot.png)
 
-Full sample run: [`docs/demo-output.txt`](docs/demo-output.txt)
+Full sample run (rule engine): [`docs/demo-output.txt`](docs/demo-output.txt)
+Full sample run (live Gemini, `Engine: gemini` on every card, Hinglish
+sample included): [`docs/demo-output-gemini.txt`](docs/demo-output-gemini.txt)
 
 ## Problem statement
 
@@ -153,7 +155,8 @@ python3 -m unittest discover tests -v
 agent.py                  # the agent (Gemini engine + rule engine + CLI)
 samples/enquiries.json    # seven sample student enquiries
 tests/test_agent.py       # unit tests (rules, hardening, validation)
-docs/demo-output.txt      # full sample run output
+docs/demo-output.txt      # full sample run output (rule engine)
+docs/demo-output-gemini.txt # full sample run output (live Gemini)
 docs/demo-screenshot.png  # demo screenshot
 README.md                 # this file
 ```
